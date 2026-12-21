@@ -1,9 +1,9 @@
 {
     "channel": "GuiTakeya",
-    "updatedAt": "2026-12-20T21:01:26.673387+00:00",
+    "updatedAt": "2026-12-21T14:06:12.571314+00:00",
     "current": {
-        "subscribers": 764,
-        "views": 225600,
+        "subscribers": 765,
+        "views": 226005,
         "videos": 49
     },
     "history": [
@@ -1289,6 +1289,12 @@
             "timestamp": "2026-12-20T21:01:26.673387+00:00",
             "subscribers": 764,
             "views": 225600,
+            "videos": 49
+        },
+        {
+            "timestamp": "2026-12-21T14:06:12.571314+00:00",
+            "subscribers": 765,
+            "views": 226005,
             "videos": 49
         }
     ]
